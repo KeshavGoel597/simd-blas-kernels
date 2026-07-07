@@ -1,0 +1,16 @@
+# Compiled binaries
+vecadd
+dotproduct
+axpy
+sparse_dot
+
+# Object files
+*.o
+*.a
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
